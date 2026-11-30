@@ -1,139 +1,179 @@
-# StructuralEngineering [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-This project aim to build an open list of tools, libraries on Structural Engineering: the objective of this project is to organize all available resources on the topic in one environment, making it easier to search for tools and even expand the structural engineering environment at github.
+# Awesome Structural Engineering [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+> A curated list of open-source libraries, software and free tools for structural engineering.
+
+This project aims to build an open list of tools and libraries for structural engineering. The goal is to gather the available resources on the topic in one place, making it easier to find tools and to grow the structural engineering ecosystem on GitHub.
+
+Contributions are welcome! Please read the [contribution guidelines](contributing.md) first.
+
+**Legend:** 🐍 Python · 🟣 Julia · 🟦 JavaScript/TypeScript · ⚙️ C, C++ or Fortran · 🌐 Runs in the browser · 🖥️ Desktop application · 📊 Excel/VBA · 🔒 Restricted license (non-commercial or proprietary) · 💤 Not maintained (no updates for 2+ years)
+
+## Contents
+
+- [Section Properties](#section-properties)
+- [Concrete Design](#concrete-design)
+- [Steel and Thin-Walled Members](#steel-and-thin-walled-members)
+- [Beam, Frame and Truss Analysis](#beam-frame-and-truss-analysis)
+- [Finite Element Analysis](#finite-element-analysis)
+- [Analysis Libraries Comparison](#analysis-libraries-comparison)
+- [Bridges](#bridges)
+- [Foundations](#foundations)
+- [Strut-and-Tie](#strut-and-tie)
+- [Reliability](#reliability)
+- [Fatigue](#fatigue)
+- [Calculation Reports and Units](#calculation-reports-and-units)
+- [BIM and Computational Design](#bim-and-computational-design)
+- [Spreadsheets](#spreadsheets)
+- [Brazilian Standards (ABNT)](#brazilian-standards-abnt)
+- [Web Tools](#web-tools)
+- [Learning Resources](#learning-resources)
+- [Data](#data)
+- [Related Lists](#related-lists)
 
 ## Section Properties
 
-[Section Properties](https://github.com/robbievanleeuwen/section-properties) is a rich library written in Python for material mechanics. It implements analysis of any section using the finite element method
-[BuildRefs Steel Sections](https://buildrefs.com/sections/) is a free browser-based reference of steel section-property tables (AISC and international shapes) with dimensions and design properties, alongside 239+ structural and construction calculators.
-[Calculadora Estructuras – steel section tables](https://www.calculadoraestructuras.es/prontuario-perfiles/) is a free browser-based table of 600 European steel sections (IPE, HEA, HEB, UPN, angles and tubes per EN 10365 / EN 10210-2), with a companion composite-section calculator for moment of inertia, centroid and principal axes. Spanish UI, CTE and Eurocode 3.
+- [section-properties](https://github.com/robbievanleeuwen/section-properties) - Analysis of arbitrary cross-sections using the finite element method, with geometric, warping and plastic properties and stress plots. 🐍
 
-## Concrete Properties
+## Concrete Design
 
-[Concrete Properties](https://github.com/robbievanleeuwen/concrete-properties) is a rich library written in Python with a focus on reinforced concrete, Prestressed Sections, steel concrete composite sections. This library models sections with their geometric and physical properties, implementing detailed graphical views of stresses, bending moments, deformations, etc.
-[Concrete Calculator Hub](https://concreteestimatorhub.com/) is a free browser-based concrete planning resource for concrete volume, bag counts, slabs, footings, post holes, shed bases, and ready-mix quantity estimates.
+- [concrete-properties](https://github.com/robbievanleeuwen/concrete-properties) - Analysis of reinforced concrete, prestressed and steel-concrete composite sections, with detailed plots of stresses, bending moments and curvatures. 🐍
+  - Standards: AS 3600:2018 (Australia), NZS 3101:2006 (New Zealand)
+  - [x] Biaxial bending
+  - [x] Moment-curvature response
+  - [x] Stress analysis
+  - [x] .dxf import
+  - [ ] Material database
+- [structuralcodes](https://github.com/fib-international/structuralcodes) - Library maintained by *fib* (International Federation for Structural Concrete) that implements design code formulas, such as Eurocode 2 and the *fib* Model Code, with section integrators for reinforced concrete sections. 🐍
+- [HollowRC](https://github.com/Kleissl/HollowRC) - Design of hollow reinforced concrete sections under combined actions (axial force, biaxial bending, shear and torsion). 🐍
+- [interaction-diagram](https://github.com/onurkoc/interaction-diagram) - M-N interaction diagram of rectangular reinforced concrete sections according to SIA 262 and EN 1992-1-1, also available [in the browser](https://interaction-diagram.onurkoc.net). 🐍 🌐
 
-### Supports standards
-- Australian standard AS 3600:2018
-- New Zealand concrete design standard NZS3101:2006
+## Steel and Thin-Walled Members
 
-### Features
-- [x] Biaxial Bending Moment
-- [x] Moment Curvature Response
-- [x] Stress Analysis
-- [x] Support .dxf
-- [ ] Material Database
+- [MSASect2](https://github.com/zsulsw/MSASect2) - Matrix Structural Analysis Software for Arbitrary Cross-sections, focused on steel sections, with buckling, biaxial bending, section properties and a useful interface. 🖥️ 🔒
+  - Although the GitHub repository is licensed under Apache 2.0, the project states that it is intended for academic and educational use and has a separate commercial license.
+  - [x] Biaxial bending
+  - [x] Stress analysis
+  - [x] .dxf import and export
+  - [x] Material and section database
+- [pyCUFSM](https://github.com/brookshsmith/pyCUFSM) - Port of CUFSM (Constrained and Unconstrained Finite Strip Method) for the buckling analysis of thin-walled members, such as cold-formed steel sections. 🐍
 
-## Symbeam
+## Beam, Frame and Truss Analysis
 
-[Symbeam](https://github.com/amcc1996/symbeam) is a library wrote in Python for educational purposes. The library models simple or continuous beams with different loading situations. The module has a plot of the bending moment, shear force and displacement of the element.
-[PolyCalc Beam Calculator](https://www.polycalc.online/beam-calculator) is a free browser-based beam calculator that draws shear, moment and deflection diagrams for simple, cantilever and continuous beams, alongside free truss, Mohr's circle and section property tools. No signup.
+- [PyNite](https://github.com/JWock82/Pynite) - One of the most complete libraries for 2D and 3D structural analysis with frame and plate elements, load combinations, P-Δ analysis and 3D visualization of models and results. 🐍
+  - [x] 3D structural analysis
+  - [x] Plate elements
+  - [x] Load combinations
+- [anaStruct](https://github.com/anastruct/anaStruct) - 2D analysis of frames and trusses, including non-linear nodes and plots of internal forces and displacements. 🐍
+- [Symbeam](https://github.com/amcc1996/symbeam) - Educational library that solves simple and continuous beams symbolically and plots bending moment, shear force and deflection. 🐍
+- [PyCBA](https://github.com/ccaprani/pycba) - Continuous beam analysis with a module dedicated to bridges, including critical values and positions and vehicle datasets. 🐍
+  - Standards: AS 5100 (Australia)
+  - [x] Moving loads
+  - [x] Envelopes
+  - [x] Influence lines
+- [TrussPy](https://github.com/adtzlr/trusspy) - Non-linear (geometric and material) truss solver with path-following methods to trace equilibrium paths. 🐍 💤
+- [StructPy](https://github.com/BrianChevalier/StructPy) - Structural analysis library based on the direct stiffness method. 🐍 💤
+- [Ftool](https://www.ftool.com.br/) - Free program for 2D frame analysis developed by Tecgraf/PUC-Rio, widely used for teaching in Brazil. 🖥️ 🔒
+- [EduBeam](https://github.com/janvorisek/edubeam) - Open-source web app for 2D analysis of beams, frames and trusses, with no installation. Its solver is the TypeScript library [EduBeam FEM](https://github.com/EduBeamApp/fem). 🌐
+  - [x] Beams, frames and trusses with hinges and member loads
+  - [x] Reactions, normal force, shear force and bending moment diagrams, deflections
+  - [x] Share links and project files
 
-## Pystra
+## Finite Element Analysis
 
-[Pystra](https://github.com/pystra/pystra?tab=readme-ov-file) is a library wrote in Python focused on structural reliability. The library has the most used methods for determining the design point, such as FOSM, FORM, Monte Carlo and SORM. Provide easy implementation of limit states and analyses, in addition to rich documentation and theory
+- [OpenSees](https://github.com/OpenSees/OpenSees) - Open System for Earthquake Engineering Simulation, a framework for non-linear static and dynamic analysis of structural and geotechnical systems, widely used in earthquake engineering research. ⚙️
+- [OpenSeesPy](https://github.com/zhuminjie/OpenSeesPy) - Python interpreter of OpenSees. 🐍
+- [opsvis](https://github.com/sewkokot/opsvis) - Plotting and post-processing of OpenSeesPy models. 🐍
+- [NuSA](https://github.com/JorgeDeLosSantos/nusa) - Simple finite element analysis library with visual outputs and plane elements. Meshes are generated with [Gmsh](https://gmsh.info), which must be installed. 🐍
+- [CalculiX](https://github.com/Dhondtguido/CalculiX) - Three-dimensional finite element program for linear and non-linear static, dynamic and thermal analysis, with an input format similar to Abaqus. ⚙️
+- [code_aster](https://www.code-aster.org) - General-purpose finite element solver developed by EDF for structural and thermo-mechanical analysis, covering non-linear, dynamic, fatigue and fracture mechanics problems. ⚙️
 
-### Features
-- [x] FORM
-- [x] FOSM
-- [x] SORM
-- [x] Monte Carlo
-- [ ] Plot
+## Analysis Libraries Comparison
 
-The only disadvantage of the lib is the lack of native plots. Libs wrote in mathlab focuses on reliability have natively plots of the number of iterations in FORM and Monte Carlo, in addition to other graphs
+Main capabilities of the open-source analysis tools in this list. Check each project's documentation for details.
 
-## PyNite
+| Tool | Dimension | Elements | Non-linear analysis | Dynamic analysis | License |
+| --- | --- | --- | --- | --- | --- |
+| PyNite | 3D | Frames, springs, plates | P-Δ, tension/compression-only, pushover | Modal | MIT |
+| anaStruct | 2D | Frames, trusses, springs | Non-linear nodes | No | LGPL-3.0 |
+| TrussPy | 3D | Trusses | Geometric and material | No | GPL-3.0 |
+| EduBeam | 2D | Beams, frames, trusses | No | No | GPL-3.0 |
+| NuSA | 2D | Springs, bars, beams, trusses, plane stress | No | No | MIT |
+| OpenSees | 2D/3D | Frames, trusses, shells, solids, zero-length | Geometric and material | Modal, time history | Custom (UC Berkeley) |
+| CalculiX | 3D | Beams, shells, solids | Geometric, material, contact | Modal, time history | GPL-2.0 |
+| code_aster | 3D | Beams, shells, solids | Geometric, material, contact | Modal, time history | GPL-3.0 |
 
-[PyNite](https://github.com/JWock82/PyNite?tab=readme-ov-file) is one of the most complete libraries written in Python for structure analysis. The module features analyzes in the 2d and 3d plane of linear, planar elements. Also provide load combinations, stability analysis and visualization of results and models (supports 3D)
+## Bridges
 
-### Features
-- [x] 3D structure analysis
-- [x] Plane analysis
-- [x] Load combinations
+- [ospgrillage](https://github.com/ssp-research/ospgrillage) - Wrapper around OpenSeesPy dedicated to the modelling and analysis of bridge deck grillage models. 🐍
 
-## Pycba
+## Foundations
 
-[Pycba](https://github.com/ccaprani/pycba?tab=readme-ov-file) is a library focused on continuous beam analysis. The lib has a module dedicated to bridge analysis, including analysis of Critical Values and Positions, vehicle dataset, etc.
+- [FoundationDesign](https://github.com/kunle009/FoundationDesign) - Modelling, analysis and code-compliant design of foundations according to Eurocode 2 and Eurocode 7. 🐍
 
-### Supports standards
-- Australian standard AS 5100
+## Strut-and-Tie
 
-### Features
-- [x] Moving Load
-- [x] Envelopes
-- [x] Influence Lines
+- [STM](https://gitlab.stud.idi.ntnu.no/martgrah/stm) - Strut-and-tie modelling tool developed as part of a master's thesis. The code behaves well, but the interface is limited, so it works best as an engine for other tools. 🐍
 
-## MSASect2 
+## Reliability
 
-[MSASect2](https://github.com/zsulsw/MSASect2) pretend to be a open source software for structural analysis focus on steel sections. Even though they claim to be a open source and the license on github be apache 2.0, there are a explicit commercial license for MSASect2. Regarding the features, the project focuses on steel sections, with buckling, biaxial-bending moment and proprieties are the main characteristics of MSASect2. All this, summed with a useful interface, makes MSASect2 an extraordinary open-source software.
+- [Pystra](https://github.com/pystra/pystra) - Structural reliability analysis with FOSM, FORM, SORM and Monte Carlo, easy definition of limit states and extensive documentation and theory. 🐍
+  - [x] FORM
+  - [x] FOSM
+  - [x] SORM
+  - [x] Monte Carlo
+  - [ ] Plots (reliability tools in MATLAB usually plot FORM and Monte Carlo convergence out of the box)
 
-### Features
-- [x] Biaxial Bending Moment
-- [x] Stress Analysis
-- [x] Support and export .dxf
-- [x] Material and section Database
+## Fatigue
 
-### STM
-[STM](https://gitlab.stud.idi.ntnu.no/martgrah/stm) is a project wrote on Python and focus on Trust and Tie modeling. Originally, the STM was devolpe as part of a master program and the objective of STM is aligne with academic purpose. The code behaviors seem to be satisfactory however the program'sinterface is poor and counterintuitive. Overall, the code is a great opportunity as engine for other codes. 
+- [fatpack](https://github.com/Gunnstein/fatpack) - Fatigue analysis of data series, with rainflow counting, endurance (S-N) curves and damage calculation. 🐍
 
-## pyCUFSM
+## Calculation Reports and Units
 
-[pyCUFSM](https://github.com/ClearCalcs/pyCUFSM?tab=readme-ov-file)
+- [handcalcs](https://github.com/connorferster/handcalcs) - Renders Python calculations as LaTeX, showing the formula, the substituted values and the result, like a hand calculation. Useful for calculation reports in Jupyter. 🐍
+- [forallpeople](https://github.com/connorferster/forallpeople) - SI units library with engineering-friendly output that works well together with handcalcs. 🐍
 
-## FoundationDesign
+## BIM and Computational Design
 
-[FoundationDesign](https://github.com/kunle009/FoundationDesign)
+- [IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell) - Library and geometry engine for reading and writing IFC (BIM) files, with Python bindings and the Bonsai add-on for Blender. ⚙️ 🐍
+- [COMPAS](https://github.com/compas-dev/compas) - Framework for research in architecture, engineering and digital fabrication, with geometry and data structures and integrations with Rhino/Grasshopper and Blender. 🐍
+- [CivPy](https://github.com/mpewsey/civpy) - Collection of civil engineering tools and algorithms. 🐍 💤
 
-## Ospgrillage 
+## Spreadsheets
 
-[Ospgrillage](https://monashsmartstructures.github.io/ospgrillage/index.html)
+- [xlFrame](https://github.com/LcnGnd/xlFrame) - Excel/VBA modules for 2D frame analysis, a good alternative for those who prefer to work in Excel. 📊 💤
 
-## Nusa
+## Brazilian Standards (ABNT)
 
-[Nusa](https://github.com/JorgeDeLosSantos/nusa) is a lib for MFE analysis write on Python. The lib use the GSHM as a engine to build the elements due to it need the GSHM installed to work that can be a restriction for use.
+Tools that implement Brazilian design standards.
 
-### Features
-- [x] Visual Outputs
-- [x] Simplicty
-- [x] Slabs
+- [FConcrete](https://github.com/luisggc/FConcrete) - Design of reinforced concrete beams according to NBR 6118:2014, with [documentation](https://fconcrete.readthedocs.io) and usage examples. 🐍
+- [NBR 6118-ts](https://github.com/Brunoengi/NBR6118-ts) - Library that implements NBR 6118:2023 calculations, with models for concrete, reinforcing and prestressing steel and load combinations. No license specified. 🟦 🔒
+- [Navier](https://github.com/Anderson3/Navier) - Desktop program for the design of reinforced concrete members (beams, columns and slabs) according to NBR 6118:2014. No license specified. 🐍 🖥️ 🔒 💤
+- [NBR6123.jl](https://github.com/tunelipt/NBR6123.jl) - Implementation of wind load calculations according to NBR 6123. 🟣
 
-## Trusspy
+## Web Tools
 
-[Trusspy](https://github.com/adtzlr/trusspy)
+Free browser-based tools that are not open-source.
 
-## HollowRC
+- [BuildRefs Steel Sections](https://buildrefs.com/sections/) - Steel section property tables (AISC and international shapes) with dimensions and design properties, alongside 239+ structural and construction calculators. 🌐 🔒
+- [Calculadora Estructuras](https://www.calculadoraestructuras.es/prontuario-perfiles/) - Tables of 600 European steel sections (IPE, HEA, HEB, UPN, angles and tubes per EN 10365 / EN 10210-2), with a composite-section calculator. Spanish UI, CTE and Eurocode 3. 🌐 🔒
+- [Concrete Calculator Hub](https://concreteestimatorhub.com/) - Concrete quantity estimates for slabs, footings, post holes and ready-mix orders. 🌐 🔒
+- [PolyCalc Beam Calculator](https://www.polycalc.online/beam-calculator) - Shear, moment and deflection diagrams for simple, cantilever and continuous beams, alongside truss, Mohr's circle and section property tools. 🌐 🔒
 
-[HollowRC](https://github.com/Kleissl/HollowRC)
+## Learning Resources
 
-## Interaction-Diagram
+- [Matrix Structural Analysis, 2nd Edition](https://digitalcommons.bucknell.edu/books/7/) - Textbook by McGuire, Gallagher and Ziemian, made freely available by the authors, that uses the [MASTAN2](https://www.mastan2.com) software for examples.
+- [MIT 1.571 Structural Analysis and Control](https://ocw.mit.edu/courses/1-571-structural-analysis-and-control-spring-2004/) - Course notes on structural analysis and structural motion control.
+- [MIT 2.092 Finite Element Analysis of Solids and Fluids I](https://ocw.mit.edu/courses/2-092-finite-element-analysis-of-solids-and-fluids-i-fall-2009/) - Video lectures by Prof. K. J. Bathe on the finite element method.
+- [MIT 4.440 Basic Structural Design](https://ocw.mit.edu/courses/4-440-basic-structural-design-spring-2009/) - Introductory course on structural design for architects and engineers.
+- [Portwood Digital](https://portwooddigital.com/) - Blog with tips and background on OpenSees by one of its core developers.
 
-[Interaction](https://github.com/onurkoc/interaction-diagram)
+## Data
 
-## Civpy
+- [PEER Ground Motion Database](https://ngawest2.berkeley.edu/) - Recorded earthquake ground motions for time history analysis, with search and scaling to a target spectrum.
+- [Center for Engineering Strong Motion Data](https://strongmotioncenter.org/) - Strong motion records from earthquakes and instrumented structures.
 
-[Civpy](https://civpy.readthedocs.io/en/latest/)
+## Related Lists
 
-## anaStruct
-
-[anaStrcut](https://github.com/ritchie46/anaStruct)
-
-
-## xlFrame
-
-[xlFrame](https://github.com/LcnGnd/xlFrame) is a group of mod for structural analysis for Excel powered by VBA. It is a good alternative for who wanna use excel to MFE 2D.
-
-## Fatpack
-
-[Fatpack](https://github.com/Gunnstein/fatpack)
-
-## StructPy
-
-[StructPy](https://github.com/BrianChevalier/StructPy?tab=readme-ov-file)
-
-## EduBeam
-
-[EduBeam](https://github.com/janvorisek/edubeam) is a free, open-source web app for 2D structural analysis of beams, frames and trusses, running in the browser with no installation. Its solver is the TypeScript library [EduBeam FEM](https://github.com/EduBeamApp/fem).
-
-### Features
-- [x] Beams, frames and trusses with hinges and member loads
-- [x] Reactions, normal force, shear force and bending moment diagrams, deflections
-- [x] Share links and project files
+- [Awesome Civil Engineering](https://github.com/QuantumNovice/awesome-civil-engineering) - Software and resources for all civil engineering disciplines.
+- [Awesome FEM4CFD](https://github.com/chennachaos/awesome-FEM4CFD) - Finite element resources for computational fluid dynamics and heat transfer.

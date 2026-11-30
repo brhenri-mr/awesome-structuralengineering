@@ -1,0 +1,59 @@
+name: Suggest a resource
+description: Suggest a library, software or tool to add to the list.
+title: "Add: "
+labels: ["suggestion"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      description: Repository or official page.
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Section Properties
+        - Concrete Design
+        - Steel and Thin-Walled Members
+        - Beam, Frame and Truss Analysis
+        - Finite Element Analysis
+        - Bridges
+        - Foundations
+        - Strut-and-Tie
+        - Reliability
+        - Fatigue
+        - Calculation Reports and Units
+        - BIM and Computational Design
+        - Spreadsheets
+        - Brazilian Standards (ABNT)
+        - Web Tools
+        - Learning Resources
+        - Data
+        - New section (explain below)
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What does it do, which language is it written in and which standards does it support?
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched the list and this resource is not there yet.
+          required: true
+        - label: The project is working and maintained.
+          required: true
