@@ -28,7 +28,6 @@ Contributions are welcome! Please read the [contribution guidelines](contributin
 - [Web Tools](#web-tools)
 - [Learning Resources](#learning-resources)
 - [Data](#data)
-- [Related Lists](#related-lists)
 
 ## Section Properties
 
@@ -91,16 +90,16 @@ Contributions are welcome! Please read the [contribution guidelines](contributin
 
 Main capabilities of the open-source analysis tools in this list. Check each project's documentation for details.
 
-| Tool | Dimension | Elements | Non-linear analysis | Dynamic analysis | License |
-| --- | --- | --- | --- | --- | --- |
-| PyNite | 3D | Frames, springs, plates | P-Δ, tension/compression-only, pushover | Modal | MIT |
-| anaStruct | 2D | Frames, trusses, springs | Non-linear nodes | No | LGPL-3.0 |
-| TrussPy | 3D | Trusses | Geometric and material | No | GPL-3.0 |
-| EduBeam | 2D | Beams, frames, trusses | No | No | GPL-3.0 |
-| NuSA | 2D | Springs, bars, beams, trusses, plane stress | No | No | MIT |
-| OpenSees | 2D/3D | Frames, trusses, shells, solids, zero-length | Geometric and material | Modal, time history | Custom (UC Berkeley) |
-| CalculiX | 3D | Beams, shells, solids | Geometric, material, contact | Modal, time history | GPL-2.0 |
-| code_aster | 3D | Beams, shells, solids | Geometric, material, contact | Modal, time history | GPL-3.0 |
+| Tool       | Dimension | Elements                                     | Non-linear analysis                     | Dynamic analysis    | License              |
+| ---------- | --------- | -------------------------------------------- | --------------------------------------- | ------------------- | -------------------- |
+| PyNite     | 3D        | Frames, springs, plates                      | P-Δ, tension/compression-only, pushover | Modal               | MIT                  |
+| anaStruct  | 2D        | Frames, trusses, springs                     | Non-linear nodes                        | No                  | LGPL-3.0             |
+| TrussPy    | 3D        | Trusses                                      | Geometric and material                  | No                  | GPL-3.0              |
+| EduBeam    | 2D        | Beams, frames, trusses                       | No                                      | No                  | GPL-3.0              |
+| NuSA       | 2D        | Springs, bars, beams, trusses, plane stress  | No                                      | No                  | MIT                  |
+| OpenSees   | 2D/3D     | Frames, trusses, shells, solids, zero-length | Geometric and material                  | Modal, time history | Custom (UC Berkeley) |
+| CalculiX   | 3D        | Beams, shells, solids                        | Geometric, material, contact            | Modal, time history | GPL-2.0              |
+| code_aster | 3D        | Beams, shells, solids                        | Geometric, material, contact            | Modal, time history | GPL-3.0              |
 
 ## Bridges
 
