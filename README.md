@@ -83,6 +83,7 @@ Contributions are welcome! Please read the [contribution guidelines](contributin
 - [OpenSeesPy](https://github.com/zhuminjie/OpenSeesPy) - Python interpreter of OpenSees. 🐍
 - [opsvis](https://github.com/sewkokot/opsvis) - Plotting and post-processing of OpenSeesPy models. 🐍
 - [NuSA](https://github.com/JorgeDeLosSantos/nusa) - Simple finite element analysis library with visual outputs and plane elements. Meshes are generated with [Gmsh](https://gmsh.info), which must be installed. 🐍
+- [AgentFEM](https://github.com/haoming-luo/agentfem) - Python framework for finite element studies with FEniCSx, including a reproducible Scordelis-Lo shell roof benchmark. 🐍
 - [CalculiX](https://github.com/Dhondtguido/CalculiX) - Three-dimensional finite element program for linear and non-linear static, dynamic and thermal analysis, with an input format similar to Abaqus. ⚙️
 - [code_aster](https://www.code-aster.org) - General-purpose finite element solver developed by EDF for structural and thermo-mechanical analysis, covering non-linear, dynamic, fatigue and fracture mechanics problems. ⚙️
 
