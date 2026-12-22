@@ -158,6 +158,7 @@ Free browser-based tools that are not open-source.
 - [Calculadora Estructuras](https://www.calculadoraestructuras.es/prontuario-perfiles/) - Tables of 600 European steel sections (IPE, HEA, HEB, UPN, angles and tubes per EN 10365 / EN 10210-2), with a composite-section calculator. Spanish UI, CTE and Eurocode 3. 🌐 🔒
 - [Concrete Calculator Hub](https://concreteestimatorhub.com/) - Concrete quantity estimates for slabs, footings, post holes and ready-mix orders. 🌐 🔒
 - [PolyCalc Beam Calculator](https://www.polycalc.online/beam-calculator) - Shear, moment and deflection diagrams for simple, cantilever and continuous beams, alongside truss, Mohr's circle and section property tools. 🌐 🔒
+- [SpecBookLog Division 03 Concrete Guide & Templates](https://specbooklog.com/guides/division-03-concrete-submittal-log-guide) - Free reference guide and Excel templates for extracting CSI MasterFormat Division 03 Concrete submittals, paired with an optional local-only browser workbench (free division preview, paid one-time export for full text-based PDFs). 🌐 🔒
 
 ## Learning Resources
 
