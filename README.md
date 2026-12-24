@@ -166,6 +166,7 @@ Free browser-based tools that are not open-source.
 - [MIT 2.092 Finite Element Analysis of Solids and Fluids I](https://ocw.mit.edu/courses/2-092-finite-element-analysis-of-solids-and-fluids-i-fall-2009/) - Video lectures by Prof. K. J. Bathe on the finite element method.
 - [MIT 4.440 Basic Structural Design](https://ocw.mit.edu/courses/4-440-basic-structural-design-spring-2009/) - Introductory course on structural design for architects and engineers.
 - [Portwood Digital](https://portwooddigital.com/) - Blog with tips and background on OpenSees by one of its core developers.
+- [Structural Model Checks](https://github.com/sharifpr-ir/structural-model-checks) - Twelve benchmark structures with exact answers to rebuild in any analysis software, including settlement, temperature, buckling and vibration cases, with a guide to common causes of a mismatch. 🐍
 
 ## Data
 
