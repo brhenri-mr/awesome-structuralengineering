@@ -157,6 +157,7 @@ Free browser-based tools that are not open-source.
 - [BuildRefs Steel Sections](https://buildrefs.com/sections/) - Steel section property tables (AISC and international shapes) with dimensions and design properties, alongside 239+ structural and construction calculators. 🌐 🔒
 - [Calculadora Estructuras](https://www.calculadoraestructuras.es/prontuario-perfiles/) - Tables of 600 European steel sections (IPE, HEA, HEB, UPN, angles and tubes per EN 10365 / EN 10210-2), with a composite-section calculator. Spanish UI, CTE and Eurocode 3. 🌐 🔒
 - [Concrete Calculator Hub](https://concreteestimatorhub.com/) - Concrete quantity estimates for slabs, footings, post holes and ready-mix orders. 🌐 🔒
+- [FramingBlueprint](https://framingblueprint.com/) - Free browser-local North American carpentry and deck framing calculators for stair stringers, roof rafters, deck joists, deck beams, and board feet, with 1/16-inch SVG blueprints and IRC R311.7 and AWC DCA-6 presets. 🌐 🔒
 - [PolyCalc Beam Calculator](https://www.polycalc.online/beam-calculator) - Shear, moment and deflection diagrams for simple, cantilever and continuous beams, alongside truss, Mohr's circle and section property tools. 🌐 🔒
 
 ## Learning Resources
