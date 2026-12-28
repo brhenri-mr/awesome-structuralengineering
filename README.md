@@ -16,6 +16,7 @@ Contributions are welcome! Please read the [contribution guidelines](contributin
 - [Beam, Frame and Truss Analysis](#beam-frame-and-truss-analysis)
 - [Finite Element Analysis](#finite-element-analysis)
 - [Analysis Libraries Comparison](#analysis-libraries-comparison)
+- - [Steel Weight Calculator](https://steelweight-calculator.com/) - Theoretical mass calculator and printable section charts for plates, bars, pipes, HSS tubing, rebar, and rolled beams (AISC, EN 10365, BS 4, IS 808) in imperial and metric units. 🌐 🔒
 - [Bridges](#bridges)
 - [Foundations](#foundations)
 - [Strut-and-Tie](#strut-and-tie)
