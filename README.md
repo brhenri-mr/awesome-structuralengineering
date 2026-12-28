@@ -55,6 +55,7 @@ Contributions are welcome! Please read the [contribution guidelines](contributin
   - [x] .dxf import and export
   - [x] Material and section database
 - [pyCUFSM](https://github.com/brookshsmith/pyCUFSM) - Port of CUFSM (Constrained and Unconstrained Finite Strip Method) for the buckling analysis of thin-walled members, such as cold-formed steel sections. 🐍
+- [steel-weight-calculator](https://github.com/ultratechai/steel-weight-calculator) - Weight and tonnage list for European hot-rolled sections (IPE, HEA, HEB, UPN) and steel plates, with CSV export, also available [in the browser](https://ultratechai.github.io/steel-weight-calculator/). 🟦 🌐
 
 ## Beam, Frame and Truss Analysis
 
@@ -83,6 +84,7 @@ Contributions are welcome! Please read the [contribution guidelines](contributin
 - [OpenSeesPy](https://github.com/zhuminjie/OpenSeesPy) - Python interpreter of OpenSees. 🐍
 - [opsvis](https://github.com/sewkokot/opsvis) - Plotting and post-processing of OpenSeesPy models. 🐍
 - [NuSA](https://github.com/JorgeDeLosSantos/nusa) - Simple finite element analysis library with visual outputs and plane elements. Meshes are generated with [Gmsh](https://gmsh.info), which must be installed. 🐍
+- [AgentFEM](https://github.com/haoming-luo/agentfem) - Python framework for finite element studies with FEniCSx, including a reproducible Scordelis-Lo shell roof benchmark. 🐍
 - [CalculiX](https://github.com/Dhondtguido/CalculiX) - Three-dimensional finite element program for linear and non-linear static, dynamic and thermal analysis, with an input format similar to Abaqus. ⚙️
 - [code_aster](https://www.code-aster.org) - General-purpose finite element solver developed by EDF for structural and thermo-mechanical analysis, covering non-linear, dynamic, fatigue and fracture mechanics problems. ⚙️
 
@@ -130,6 +132,7 @@ Main capabilities of the open-source analysis tools in this list. Check each pro
 
 - [handcalcs](https://github.com/connorferster/handcalcs) - Renders Python calculations as LaTeX, showing the formula, the substituted values and the result, like a hand calculation. Useful for calculation reports in Jupyter. 🐍
 - [forallpeople](https://github.com/connorferster/forallpeople) - SI units library with engineering-friendly output that works well together with handcalcs. 🐍
+- [CalcBasis](https://github.com/CalcBasis/calcbasis) - Open-source calculation engine and MCP server for structural steel, connections, loads and related mechanical checks, with unit validation, applicability checks and cited standards. 🐍
 
 ## BIM and Computational Design
 
@@ -156,7 +159,10 @@ Free browser-based tools that are not open-source.
 
 - [BuildRefs Steel Sections](https://buildrefs.com/sections/) - Steel section property tables (AISC and international shapes) with dimensions and design properties, alongside 239+ structural and construction calculators. 🌐 🔒
 - [Calculadora Estructuras](https://www.calculadoraestructuras.es/prontuario-perfiles/) - Tables of 600 European steel sections (IPE, HEA, HEB, UPN, angles and tubes per EN 10365 / EN 10210-2), with a composite-section calculator. Spanish UI, CTE and Eurocode 3. 🌐 🔒
+- [Caltuto](https://caltuto.com/en/beam-calculator) - Reactions, shear and moment diagrams for beams, frames and trusses with a full step-by-step solution, plus deflections, section properties and Mohr's circle, in 16 languages. Model and reactions are free, the full steps are paid. 🌐 🔒
 - [Concrete Calculator Hub](https://concreteestimatorhub.com/) - Concrete quantity estimates for slabs, footings, post holes and ready-mix orders. 🌐 🔒
+- [FramingBlueprint](https://framingblueprint.com/) - Free browser-local North American carpentry and deck framing calculators for stair stringers, roof rafters, deck joists, deck beams, and board feet, with 1/16-inch SVG blueprints and IRC R311.7 and AWC DCA-6 presets. 🌐 🔒
+- [Cvil Eurocode Calculators](https://cvil.nl/calculators/) - Wind loads, load combinations, steel, timber and concrete beams, and concrete sections to the Eurocodes with the Dutch National Annexes, showing the clause, formula and substituted values for each step. 🌐 🔒
 - [PolyCalc Beam Calculator](https://www.polycalc.online/beam-calculator) - Shear, moment and deflection diagrams for simple, cantilever and continuous beams, alongside truss, Mohr's circle and section property tools. 🌐 🔒
 
 ## Learning Resources
@@ -167,7 +173,7 @@ Free browser-based tools that are not open-source.
 - [MIT 2.092 Finite Element Analysis of Solids and Fluids I](https://ocw.mit.edu/courses/2-092-finite-element-analysis-of-solids-and-fluids-i-fall-2009/) - Video lectures by Prof. K. J. Bathe on the finite element method.
 - [MIT 4.440 Basic Structural Design](https://ocw.mit.edu/courses/4-440-basic-structural-design-spring-2009/) - Introductory course on structural design for architects and engineers.
 - [Portwood Digital](https://portwooddigital.com/) - Blog with tips and background on OpenSees by one of its core developers.
-  
+- [Structural Model Checks](https://github.com/sharifpr-ir/structural-model-checks) - Twelve benchmark structures with exact answers to rebuild in any analysis software, including settlement, temperature, buckling and vibration cases, with a guide to common causes of a mismatch. 🐍
 
 ## Data
 
