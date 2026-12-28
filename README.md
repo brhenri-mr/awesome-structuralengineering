@@ -55,6 +55,7 @@ Contributions are welcome! Please read the [contribution guidelines](contributin
   - [x] .dxf import and export
   - [x] Material and section database
 - [pyCUFSM](https://github.com/brookshsmith/pyCUFSM) - Port of CUFSM (Constrained and Unconstrained Finite Strip Method) for the buckling analysis of thin-walled members, such as cold-formed steel sections. 🐍
+- [steel-weight-calculator](https://github.com/ultratechai/steel-weight-calculator) - Weight and tonnage list for European hot-rolled sections (IPE, HEA, HEB, UPN) and steel plates, with CSV export, also available [in the browser](https://ultratechai.github.io/steel-weight-calculator/). 🟦 🌐
 
 ## Beam, Frame and Truss Analysis
 
