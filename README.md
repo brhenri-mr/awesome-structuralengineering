@@ -55,6 +55,7 @@ Contributions are welcome! Please read the [contribution guidelines](contributin
   - [x] .dxf import and export
   - [x] Material and section database
 - [pyCUFSM](https://github.com/brookshsmith/pyCUFSM) - Port of CUFSM (Constrained and Unconstrained Finite Strip Method) for the buckling analysis of thin-walled members, such as cold-formed steel sections. 🐍
+- [steel-weight-calculator](https://github.com/ultratechai/steel-weight-calculator) - Weight and tonnage list for European hot-rolled sections (IPE, HEA, HEB, UPN) and steel plates, with CSV export, also available [in the browser](https://ultratechai.github.io/steel-weight-calculator/). 🟦 🌐
 
 ## Beam, Frame and Truss Analysis
 
@@ -130,6 +131,7 @@ Main capabilities of the open-source analysis tools in this list. Check each pro
 
 - [handcalcs](https://github.com/connorferster/handcalcs) - Renders Python calculations as LaTeX, showing the formula, the substituted values and the result, like a hand calculation. Useful for calculation reports in Jupyter. 🐍
 - [forallpeople](https://github.com/connorferster/forallpeople) - SI units library with engineering-friendly output that works well together with handcalcs. 🐍
+- [CalcBasis](https://github.com/CalcBasis/calcbasis) - Open-source calculation engine and MCP server for structural steel, connections, loads and related mechanical checks, with unit validation, applicability checks and cited standards. 🐍
 
 ## BIM and Computational Design
 
@@ -156,8 +158,10 @@ Free browser-based tools that are not open-source.
 
 - [BuildRefs Steel Sections](https://buildrefs.com/sections/) - Steel section property tables (AISC and international shapes) with dimensions and design properties, alongside 239+ structural and construction calculators. 🌐 🔒
 - [Calculadora Estructuras](https://www.calculadoraestructuras.es/prontuario-perfiles/) - Tables of 600 European steel sections (IPE, HEA, HEB, UPN, angles and tubes per EN 10365 / EN 10210-2), with a composite-section calculator. Spanish UI, CTE and Eurocode 3. 🌐 🔒
+- [Caltuto](https://caltuto.com/en/beam-calculator) - Reactions, shear and moment diagrams for beams, frames and trusses with a full step-by-step solution, plus deflections, section properties and Mohr's circle, in 16 languages. Model and reactions are free, the full steps are paid. 🌐 🔒
 - [Concrete Calculator Hub](https://concreteestimatorhub.com/) - Concrete quantity estimates for slabs, footings, post holes and ready-mix orders. 🌐 🔒
 - [FramingBlueprint](https://framingblueprint.com/) - Free browser-local North American carpentry and deck framing calculators for stair stringers, roof rafters, deck joists, deck beams, and board feet, with 1/16-inch SVG blueprints and IRC R311.7 and AWC DCA-6 presets. 🌐 🔒
+- [Cvil Eurocode Calculators](https://cvil.nl/calculators/) - Wind loads, load combinations, steel, timber and concrete beams, and concrete sections to the Eurocodes with the Dutch National Annexes, showing the clause, formula and substituted values for each step. 🌐 🔒
 - [PolyCalc Beam Calculator](https://www.polycalc.online/beam-calculator) - Shear, moment and deflection diagrams for simple, cantilever and continuous beams, alongside truss, Mohr's circle and section property tools. 🌐 🔒
 
 ## Learning Resources
