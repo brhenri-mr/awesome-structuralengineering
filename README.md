@@ -154,7 +154,6 @@ Tools that implement Brazilian design standards.
 
 Free browser-based tools that are not open-source.
 
-- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) - Interactive physics bridge-building simulation with timber, rope, iron and steel, live stress colours, slow-motion break replay, 60 railway levels, a sandbox and a level editor. 🌐 🔒
 - [BuildRefs Steel Sections](https://buildrefs.com/sections/) - Steel section property tables (AISC and international shapes) with dimensions and design properties, alongside 239+ structural and construction calculators. 🌐 🔒
 - [Calculadora Estructuras](https://www.calculadoraestructuras.es/prontuario-perfiles/) - Tables of 600 European steel sections (IPE, HEA, HEB, UPN, angles and tubes per EN 10365 / EN 10210-2), with a composite-section calculator. Spanish UI, CTE and Eurocode 3. 🌐 🔒
 - [Concrete Calculator Hub](https://concreteestimatorhub.com/) - Concrete quantity estimates for slabs, footings, post holes and ready-mix orders. 🌐 🔒
@@ -162,11 +161,13 @@ Free browser-based tools that are not open-source.
 
 ## Learning Resources
 
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) - Interactive physics bridge-building simulation with timber, rope, iron and steel, live stress colours, slow-motion break replay, 60 railway levels, a sandbox and a level editor. 🌐 🔒
 - [Matrix Structural Analysis, 2nd Edition](https://digitalcommons.bucknell.edu/books/7/) - Textbook by McGuire, Gallagher and Ziemian, made freely available by the authors, that uses the [MASTAN2](https://www.mastan2.com) software for examples.
 - [MIT 1.571 Structural Analysis and Control](https://ocw.mit.edu/courses/1-571-structural-analysis-and-control-spring-2004/) - Course notes on structural analysis and structural motion control.
 - [MIT 2.092 Finite Element Analysis of Solids and Fluids I](https://ocw.mit.edu/courses/2-092-finite-element-analysis-of-solids-and-fluids-i-fall-2009/) - Video lectures by Prof. K. J. Bathe on the finite element method.
 - [MIT 4.440 Basic Structural Design](https://ocw.mit.edu/courses/4-440-basic-structural-design-spring-2009/) - Introductory course on structural design for architects and engineers.
 - [Portwood Digital](https://portwooddigital.com/) - Blog with tips and background on OpenSees by one of its core developers.
+  
 
 ## Data
 
