@@ -16,7 +16,6 @@ Contributions are welcome! Please read the [contribution guidelines](contributin
 - [Beam, Frame and Truss Analysis](#beam-frame-and-truss-analysis)
 - [Finite Element Analysis](#finite-element-analysis)
 - [Analysis Libraries Comparison](#analysis-libraries-comparison)
-- - [Steel Weight Calculator](https://steelweight-calculator.com/) - Theoretical mass calculator and printable section charts for plates, bars, pipes, HSS tubing, rebar, and rolled beams (AISC, EN 10365, BS 4, IS 808) in imperial and metric units. 🌐 🔒
 - [Bridges](#bridges)
 - [Foundations](#foundations)
 - [Strut-and-Tie](#strut-and-tie)
@@ -165,6 +164,7 @@ Free browser-based tools that are not open-source.
 - [FramingBlueprint](https://framingblueprint.com/) - Free browser-local North American carpentry and deck framing calculators for stair stringers, roof rafters, deck joists, deck beams, and board feet, with 1/16-inch SVG blueprints and IRC R311.7 and AWC DCA-6 presets. 🌐 🔒
 - [Cvil Eurocode Calculators](https://cvil.nl/calculators/) - Wind loads, load combinations, steel, timber and concrete beams, and concrete sections to the Eurocodes with the Dutch National Annexes, showing the clause, formula and substituted values for each step. 🌐 🔒
 - [PolyCalc Beam Calculator](https://www.polycalc.online/beam-calculator) - Shear, moment and deflection diagrams for simple, cantilever and continuous beams, alongside truss, Mohr's circle and section property tools. 🌐 🔒
+- [Steel Weight Calculator](https://steelweight-calculator.com/) - Theoretical mass calculator and printable section charts for plates, bars, pipes, HSS tubing, rebar, and rolled beams (AISC, EN 10365, BS 4, IS 808) in imperial and metric units. 🌐 🔒
 
 ## Learning Resources
 
