@@ -167,6 +167,7 @@ Free browser-based tools that are not open-source.
 
 ## Learning Resources
 
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) - Interactive physics bridge-building simulation with timber, rope, iron and steel, live stress colours, slow-motion break replay, 60 railway levels, a sandbox and a level editor. 🌐 🔒
 - [Matrix Structural Analysis, 2nd Edition](https://digitalcommons.bucknell.edu/books/7/) - Textbook by McGuire, Gallagher and Ziemian, made freely available by the authors, that uses the [MASTAN2](https://www.mastan2.com) software for examples.
 - [MIT 1.571 Structural Analysis and Control](https://ocw.mit.edu/courses/1-571-structural-analysis-and-control-spring-2004/) - Course notes on structural analysis and structural motion control.
 - [MIT 2.092 Finite Element Analysis of Solids and Fluids I](https://ocw.mit.edu/courses/2-092-finite-element-analysis-of-solids-and-fluids-i-fall-2009/) - Video lectures by Prof. K. J. Bathe on the finite element method.
