@@ -130,6 +130,7 @@ Main capabilities of the open-source analysis tools in this list. Check each pro
 
 - [handcalcs](https://github.com/connorferster/handcalcs) - Renders Python calculations as LaTeX, showing the formula, the substituted values and the result, like a hand calculation. Useful for calculation reports in Jupyter. 🐍
 - [forallpeople](https://github.com/connorferster/forallpeople) - SI units library with engineering-friendly output that works well together with handcalcs. 🐍
+- [CalcBasis](https://github.com/CalcBasis/calcbasis) - Open-source calculation engine and MCP server for structural steel, connections, loads and related mechanical checks, with unit validation, applicability checks and cited standards. 🐍
 
 ## BIM and Computational Design
 
