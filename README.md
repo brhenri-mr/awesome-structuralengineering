@@ -166,6 +166,7 @@ Free browser-based tools that are not open-source.
 - [Cvil Eurocode Calculators](https://cvil.nl/calculators/) - Wind loads, load combinations, steel, timber and concrete beams, and concrete sections to the Eurocodes with the Dutch National Annexes, showing the clause, formula and substituted values for each step. 🌐 🔒
 - [PolyCalc Beam Calculator](https://www.polycalc.online/beam-calculator) - Shear, moment and deflection diagrams for simple, cantilever and continuous beams, alongside truss, Mohr's circle and section property tools. 🌐 🔒
 - [Steel Weight Calculator](https://steelweight-calculator.com/) - Theoretical mass calculator and printable section charts for plates, bars, pipes, HSS tubing, rebar, and rolled beams (AISC, EN 10365, BS 4, IS 808) in imperial and metric units. 🌐 🔒
+- [SteelBOMCalc](https://steelbomcalc.com/) - Multi-line steel and metal Bill of Materials (BOM) weight calculator for mixed alloys and shapes (plates, 14 US sheet gauges 7–30 GA, bars, pipes, HSS tubing, angles, channels, I-beams, and #3–#11 rebar) with 45,000 lb flatbed truckload utilization and CSV takeoff export; browser-local, no signup. 🌐 🔒
 
 ## Learning Resources
 
